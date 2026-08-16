@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Wedding Memories | Video Gallery</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+</head>
+
+<body>
+
+  <header class="navbar">
+
+    <div class="logo">
+      <span>♥</span>
+      Wedding Memories
+    </div>
+
+    <nav id="nav">
+      <a href="#home">Home</a>
+      <a href="#videos">Videos</a>
+      <a href="#about">About</a>
+    </nav>
+
+    <button class="menu-btn" id="menuBtn">
+      ☰
+    </button>
+
+  </header>
+
+
+  <main>
+
+    <section class="hero" id="home">
+
+      <div class="hero-content">
+
+        <p class="small-title">
+          OUR BEAUTIFUL MEMORIES
+        </p>
+
+        <h1>
+          Moments That
+          <span>Last Forever</span>
+        </h1>
+
+        <p class="hero-text">
+          Relive every smile, every dance and every beautiful
+          moment through our wedding memories.
+        </p>
+
+        <a href="#videos" class="hero-btn">
+          Explore Memories
+          <span>↓</span>
+        </a>
+
+      </div>
+
+    </section>
+
+
+    <section class="video-section" id="videos">
+
+      <div class="section-heading">
+
+        <div>
+
+          <p class="small-title">
+            OUR COLLECTION
+          </p>
+
+          <h2>
+            Wedding <span>Stories</span>
+          </h2>
+
+        </div>
+
+
+        <div class="search-box">
+
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Search videos..."
+          >
+
+          <span>⌕</span>
+
+        </div>
+
+      </div>
+
+
+      <div class="filters">
+
+        <button
+          class="filter active"
+          data-filter="all"
+        >
+          All
+        </button>
+
+        <button
+          class="filter"
+          data-filter="wedding"
+        >
+          Wedding
+        </button>
+
+        <button
+          class="filter"
+          data-filter="dance"
+        >
+          Dance
+        </button>
+
+        <button
+          class="filter"
+          data-filter="couple"
+        >
+          Couple
+        </button>
+
+        <button
+          class="filter"
+          data-filter="ceremony"
+        >
+          Ceremony
+        </button>
+
+      </div>
+
+
+      <div class="video-grid" id="videoGrid">
+
+
+        <!-- VIDEO 1 -->
+
+        <article
+          class="video-card"
+          data-category="wedding"
+          data-title="Beautiful Wedding"
+        >
+
+          <div class="video-wrapper">
+
+            <video
+              preload="metadata"
+              controls
+              poster="https://images.unsplash.com/photo-1519741497674-611481863552?w=1200"
+            >
+
+              <source
+                src="./Moonlight%20_%20Yo%20Yo%20Honey%20Singh%20feat.%20Priceless%20_%20Full%20Video%20(1).mp4"
+                type="video/mp4"
+              >
+
+            </video>
+
+            <button class="play-btn">
+              ▶
+            </button>
+
+            <span class="quality">
+              4K
+            </span>
+
+          </div>
+
+
+          <div class="video-info">
+
+            <div>
+
+              <h3>
+                Beautiful Wedding
+              </h3>
+
+              <p>
+                Wedding Ceremony
+              </p>
+
+            </div>
+
+            <button
+              class="download-btn"
+              data-video="./Moonlight%20_%20Yo%20Yo%20Honey%20Singh%20feat.%20Priceless%20_%20Full%20Video%20(1).mp4"
+            >
+              ↓
+            </button>
+
+          </div>
+
+        </article>
+
+
+        <!-- VIDEO 2 -->
+
+        <article
+          class="video-card"
+          data-category="couple"
+          data-title="Bride And Groom"
+        >
+
+          <div class="video-wrapper">
+
+            <video
+              preload="metadata"
+              controls
+              poster="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=1200"
+            >
+
+              <source
+                src="./Moonlight%20_%20Yo%20Yo%20Honey%20Singh%20feat.%20Priceless%20_%20Full%20Video%20(1).mp4"
+                type="video/mp4"
+              >
+
+            </video>
+
+            <button class="play-btn">
+              ▶
+            </button>
+
+            <span class="quality">
+              1080P
+            </span>
+
+          </div>
+
+
+          <div class="video-info">
+
+            <div>
+
+              <h3>
+                Bride & Groom
+              </h3>
+
+              <p>
+                Couple Moments
+              </p>
+
+            </div>
+
+            <button
+              class="download-btn"
+              data-video="./Moonlight%20_%20Yo%20Yo%20Honey%20Singh%20feat.%20Priceless%20_%20Full%20Video%20(1).mp4"
+            >
+              ↓
+            </button>
+
+          </div>
+
+        </article>
+
+
+        <!-- VIDEO 3 -->
+
+        <article
+          class="video-card"
+          data-category="dance"
+          data-title="Wedding Dance"
+        >
+
+          <div class="video-wrapper">
+
+            <video
+              preload="metadata"
+              controls
+              poster="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=1200"
+            >
+
+              <source
+                src="./Moonlight%20_%20Yo%20Yo%20Honey%20Singh%20feat.%20Priceless%20_%20Full%20Video%20(1).mp4"
+                type="video/mp4"
+              >
+
+            </video>
+
+            <button class="play-btn">
+              ▶
+            </button>
+
+            <span class="quality">
+              4K
+            </span>
+
+          </div>
+
+
+          <div class="video-info">
+
+            <div>
+
+              <h3>
+                Wedding Dance
+              </h3>
+
+              <p>
+                Dance Night
+              </p>
+
+            </div>
+
+            <button
+              class="download-btn"
+              data-video="./Moonlight%20_%20Yo%20Yo%20Honey%20Singh%20feat.%20Priceless%20_%20Full%20Video%20(1).mp4"
+            >
+              ↓
+            </button>
+
+          </div>
+
+        </article>
+
+
+        <!-- VIDEO 4 -->
+
+        <article
+          class="video-card"
+          data-category="ceremony"
+          data-title="Wedding Ceremony"
+        >
+
+          <div class="video-wrapper">
+
+            <video
+              preload="metadata"
+              poster="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=1200"
+            >
+
+              <source
+                src="videos/wedding-4.mp4"
+                type="video/mp4"
+              >
+
+            </video>
+
+            <button class="play-btn">
+              ▶
+            </button>
+
+            <span class="quality">
+              1080P
+            </span>
+
+          </div>
+
+
+          <div class="video-info">
+
+            <div>
+
+              <h3>
+                Wedding Ceremony
+              </h3>
+
+              <p>
+                Special Moments
+              </p>
+
+            </div>
+
+            <button
+              class="download-btn"
+              data-video="videos/wedding-4.mp4"
+            >
+              ↓
+            </button>
+
+          </div>
+
+        </article>
+
+
+        <!-- VIDEO 5 -->
+
+        <article
+          class="video-card"
+          data-category="couple"
+          data-title="Romantic Couple"
+        >
+
+          <div class="video-wrapper">
+
+            <video
+              preload="metadata"
+              poster="https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=1200"
+            >
+
+              <source
+                src="videos/wedding-5.mp4"
+                type="video/mp4"
+              >
+
+            </video>
+
+            <button class="play-btn">
+              ▶
+            </button>
+
+            <span class="quality">
+              4K
+            </span>
+
+          </div>
+
+
+          <div class="video-info">
+
+            <div>
+
+              <h3>
+                Romantic Couple
+              </h3>
+
+              <p>
+                Love Story
+              </p>
+
+            </div>
+
+            <button
+              class="download-btn"
+              data-video="videos/wedding-5.mp4"
+            >
+              ↓
+            </button>
+
+          </div>
+
+        </article>
+
+
+        <!-- VIDEO 6 -->
+
+        <article
+          class="video-card"
+          data-category="wedding"
+          data-title="Wedding Celebration"
+        >
+
+          <div class="video-wrapper">
+
+            <video
+              preload="metadata"
+              poster="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=1200"
+            >
+
+              <source
+                src="videos/wedding-6.mp4"
+                type="video/mp4"
+              >
+
+            </video>
+
+            <button class="play-btn">
+              ▶
+            </button>
+
+            <span class="quality">
+              1080P
+            </span>
+
+          </div>
+
+
+          <div class="video-info">
+
+            <div>
+
+              <h3>
+                Wedding Celebration
+              </h3>
+
+              <p>
+                Family Moments
+              </p>
+
+            </div>
+
+            <button
+              class="download-btn"
+              data-video="videos/wedding-6.mp4"
+            >
+              ↓
+            </button>
+
+          </div>
+
+        </article>
+
+      </div>
+
+
+      <p
+        class="no-results"
+        id="noResults"
+      >
+        No videos found.
+      </p>
+
+    </section>
+
+
+    <section class="quote-section" id="about">
+
+      <div>
+
+        <p class="small-title">
+          FOREVER & ALWAYS
+        </p>
+
+        <h2>
+          "The best thing about memories
+          is making them."
+        </h2>
+
+        <p>
+          Every wedding tells a unique story.
+          Keep your most beautiful moments safe
+          and relive them whenever you want.
+        </p>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <footer>
+
+    <div class="footer-logo">
+      ♥ Wedding Memories
+    </div>
+
+    <p>
+      Made with love for beautiful memories.
+    </p>
+
+    <p class="copyright">
+      © 2026 Wedding Memories
+    </p>
+
+  </footer>
+
+
+  <!-- FULLSCREEN VIDEO MODAL -->
+
+  <div
+    class="video-modal"
+    id="videoModal"
+  >
+
+    <button
+      class="close-modal"
+      id="closeModal"
+    >
+      ×
+    </button>
+
+
+    <div class="modal-content">
+
+      <video
+        id="modalVideo"
+        controls
+        playsinline
+      ></video>
+
+
+      <div class="modal-actions">
+
+        <button id="fullscreenBtn">
+          ⛶ Fullscreen
+        </button>
+
+        <button id="modalDownload">
+          ↓ Download Original
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
